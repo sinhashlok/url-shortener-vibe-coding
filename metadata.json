@@ -1,0 +1,5 @@
+{
+  "name": "URL Shortener",
+  "description": "A modern URL shortener and click tracking dashboard application.",
+  "requestFramePermissions": []
+}
